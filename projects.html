@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Projects</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href='https://fonts.googleapis.com/css?family=Spectral' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Roboto Mono' rel='stylesheet'>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <nav>
+            <div class="nav-left">
+                <a href="index.html" class="nav-btn">HOME</a>
+                <a href="about.html" class="nav-btn">ABOUT</a>
+                <a href="contact.html" class="nav-btn">CONTACT</a>
+            </div>
+            <button id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+            <div class="nav-right">
+                <a href="https://www.linkedin.com/in/vanshika-rallapalli-857725370" aria-label="LinkedIn">
+                    <img src="images/linkedin.png" width="40" alt="LinkedIn">
+                </a>
+                <a href="https://github.com/v4nsh1k4" aria-label="GitHub">
+                    <img src="images/github.png" width="40" alt="Github">
+                </a>
+                <a href="mailto:vanshika.rallapalli@gmail.com" aria-label="Email">
+                    <img src="images/gmail.png" width="40" alt="Gmail">
+                </a>
+            </div>
+        </nav>
+        <main class="page-container">
+            <header class="page-header">
+                <h1>Projects</h1>
+                <p>Things I've built and what I learned from them.</p>
+            </header>
+            <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+                <button class="filter-btn active" data-tag="all">All</button>
+                <button class="filter-btn" data-tag="c">C</button>
+                <button class="filter-btn" data-tag="data-structures">Data Structures</button>
+                <button class="filter-btn" data-tag="cli">CLI</button>
+                <button class="filter-btn" data-tag="html-css">HTML/CSS</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <article class="project-card reveal" data-tags="c data-structures cli">
+                    <h3>Music Manager</h3>
+                    <p>The above project is a command-line music management application in C. It lets users organise songs into albums, create playlists and simulate playback options like play, skip, and removing songs. It also saves albums and command logs across sessions using linked lists and modular code. I built it to pratice C concepts like pointers, dynamic memory, and structuring larger programs.</p>
+                    <p>If I could do it differently now, I'd improve the way I'm taking input, since I haven't done it in the most optimal way, and it also inconviences the user if they forget what songs they have in their library. For technology tradeoffs, I chose C and linked lists to learn more about data structures, but this made development more complex and time-consuming compared to using a higher-level language or built-in data structures.</p>
+                    <div class="project-tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Data Structures</span>
+                        <span class="tag">CLI</span>
+                    </div>
+                    <a href="https://github.com/v4nsh1k4/music_manager" class="project-link" target="_blank" rel="noopener">
+                        View on GitHub →
+                    </a>
+                </article>
+                <article class="project-card reveal" data-tags="c data-structures cli">
+                    <h3>Twixt Game</h3>
+                    <p>The above project is a command-line implementation of the board game Twixt in C. It allows 2 players to take turns placing pegs on the board, automatically altering between Red and Black, and checks for a winning path using custom data structures I've made and path detection logic. The game runs entirely in terminal, displaying the board with simple character symbols. I built this project to pratice implementing game logic in C.</p>
+                    <p>If I re-did this project, I would probably make it colour coded and used better symbols for easier visual understanding of where links are forming on the board. For technology tradeoffs, C gave me better control over how the game works and made the path-checking logic more efficient, but it also made the code harder to write and manage since I had to create the data structures myself instead of using built-in features like in higher-level languages.</p>
+                    <div class="project-tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Data Structures</span>
+                        <span class="tag">CLI</span>
+                    </div>
+                    <a href="https://github.com/v4nsh1k4/twixt_game" class="project-link" target="_blank" rel="noopener">
+                        View on GitHub →
+                    </a>
+                </article>
+                <article class="project-card reveal" data-tags="html-css">
+                    <h3>Google Homepage Clone</h3>
+                    <p>
+                       This project is basically a clone of the Google homepage that I built from scratch using HTML, CSS, and a bit of JavaScript. I tried to match the layout as closely as possible using Flexbox. The main goal was to understand how a simple looking UI is actually structured. I also added some JS for the search bar so it does not allow empty input, checks the number of characters typed, and displays that info.
+                    </p>
+                    <p>
+                        While building it, I realised how much small spacing and alignment details actually matter to make things look clean. If I were to improve it, I would probably add a real working search feature and make it fully responsive. I kept it all in plain HTML, CSS, and JS to really get a solid grip on the basics, even though it made things a bit more manual.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">HTML/CSS</span>
+                    </div>
+                    <a href="https://github.com/v4nsh1k4/google_homepage_clone" class="project-link" target="_blank" rel="noopener">
+                        View on GitHub →
+                    </a>
+                </article>
+            </div>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
